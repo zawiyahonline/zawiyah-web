@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zawiyah Online Islamic School</title>
-<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia), read parent and student reviews in compact cards that glide sideways, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options and contact departments become swipeable card rows with position dots. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration.">
+<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options and contact departments become swipeable card rows with position dots. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration.">
 <meta name="description" content="Zawiyah Online Islamic School provides interactive Quran, Arabic and Islamic studies for children worldwide. Group, one-to-one and flexible classes with a free demo class.">
 <meta property="og:title" content="Zawiyah Online Islamic School">
 <meta property="og:description" content="Nurturing young minds globally with Islamic learning. Book a free demo class.">
@@ -833,6 +833,17 @@ footer .wrap{display:block}
   .chat-fab svg{width:22px;height:22px}
   .dock{right:68px}
 }
+/* phone map: same as laptop (names on the map), swipe sideways to pan */
+@media(max-width:600px){
+  .mapbox{padding:12px!important}
+  .mapscroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .mapscroll::-webkit-scrollbar{display:none}
+  .map{width:900px!important;max-width:none!important;margin:0!important}
+  .map .labels{display:inline!important}
+  .map .land{stroke-width:3.3!important}
+  .map .arcs{stroke-width:1.4!important}
+  .mchips{display:none!important}
+}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -1338,6 +1349,12 @@ document.querySelectorAll('.swipe').forEach(row=>{
   const upd=()=>{const w=row.firstElementChild.getBoundingClientRect().width+12;const k=Math.min(n-1,Math.round(row.scrollLeft/w));dots.forEach((x,i)=>x.classList.toggle('on',i===k));};
   row.addEventListener('scroll',upd,{passive:true}); upd();
 });
+</script>
+<script>
+/* phone map: start the pan on India and the Gulf */
+(()=>{const m=document.querySelector('.mapscroll');if(!m)return;
+const go=()=>{if(m.scrollWidth>m.clientWidth+4){m.scrollLeft=Math.max(0,m.scrollWidth*0.69-m.clientWidth/2);}};
+go();addEventListener('load',go);})();
 </script>
 </body>
 </html>
