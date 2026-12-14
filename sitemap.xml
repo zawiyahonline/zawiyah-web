@@ -4,31 +4,31 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
-    <loc>https://zawiyahonline.com/</loc>
+    <loc>https://zawiyah.in/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://zawiyahonline.com/teacher-selection-demo.html</loc>
+    <loc>https://zawiyah.in/teacher-selection-demo.html</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://zawiyahonline.com/teacher-register.html</loc>
+    <loc>https://zawiyah.in/teacher-register.html</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://zawiyahonline.com/teacher-login.html</loc>
+    <loc>https://zawiyah.in/teacher-login.html</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://zawiyahonline.com/student-portal.html</loc>
+    <loc>https://zawiyah.in/student-portal.html</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

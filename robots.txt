@@ -9,4 +9,4 @@ Disallow: /admin-setup.html
 Disallow: /admin-forgot-password.html
 Disallow: /api/
 
-Sitemap: https://zawiyahonline.com/sitemap.xml
+Sitemap: https://zawiyah.in/sitemap.xml
