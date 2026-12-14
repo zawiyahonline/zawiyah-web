@@ -818,6 +818,21 @@ footer .wrap{display:block}
 .rcard figcaption b{font-size:13.5px}
 @media(max-width:820px){.fam{width:min(52%,240px)!important}}
 @media(max-width:600px){.fam{width:min(46%,180px)!important}.rcard{width:min(240px,68vw);padding:14px 15px}.rcard blockquote{font-size:13px}}
+/* hero: soft shading only, no ring lines; smaller action buttons */
+.aura{box-shadow:none!important;border:0!important;background:radial-gradient(circle at 50% 50%,rgba(44,201,181,.16),rgba(14,84,96,.07) 45%,transparent 68%)!important}
+.aura::before,.aura::after{display:none!important}
+.hero .cta .btn{min-height:42px;padding:0 18px;font-size:14px}
+.dk{min-height:38px;padding:0 14px;font-size:13px}
+.dk .ico{width:15px;height:15px}
+@media(max-width:600px){
+  .hero .cta{flex-direction:column;align-items:center;gap:8px}
+  .hero .cta .btn{width:auto!important;min-height:40px;padding:0 18px;font-size:13.5px}
+  .dock{padding:4px;gap:4px;border-radius:14px}
+  .dk{min-height:38px;font-size:12.5px;padding:0 6px;border-radius:10px}
+  .chat-fab{width:48px;height:48px}
+  .chat-fab svg{width:22px;height:22px}
+  .dock{right:68px}
+}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>

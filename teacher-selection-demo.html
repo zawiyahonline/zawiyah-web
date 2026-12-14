@@ -578,14 +578,15 @@ Thank you.`;
       // WhatsApp URL (Using official number: 6282552309 with international prefix 916282552309)
       const waUrl = `https://wa.me/916282552309?text=${encodeURIComponent(message)}`;
 
+      // Open WhatsApp straight from the tap: phone browsers block pop-ups opened after a delay
+      window.location.href = waUrl;
       setTimeout(() => {
-        window.open(waUrl, '_blank');
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.innerHTML = '<span>APPLY FOR DEMO CLASS</span><i data-lucide="send" class="w-4 h-4"></i>';
           lucide.createIcons();
         }
-      }, 500);
+      }, 1500);
     });
 
     // Clear error on input
