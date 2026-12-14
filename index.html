@@ -880,6 +880,15 @@ footer .wrap{display:block}
 /* joyful image: new artwork, moderate size */
 .joy{max-width:720px!important}
 @media(max-width:600px){.joy{max-width:92%!important}}
+/* learning options heading: smaller, with a teal shimmer and drawn underline */
+h2.lp{font-size:clamp(22px,2.3vw,30px)!important;line-height:1.25}
+h2.lp .grad{position:relative;display:inline-block}
+h2.lp .grad .w>span{background:linear-gradient(100deg,#2cc9b5 0%,#5fd8c8 35%,#e6fffb 50%,#5fd8c8 65%,#2cc9b5 100%)!important;background-size:250% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:lpshine 4.5s ease-in-out infinite!important}
+h2.lp .grad::after{content:'';position:absolute;left:0;right:0;bottom:-4px;height:2px;border-radius:2px;background:linear-gradient(90deg,#2cc9b5,rgba(44,201,181,0));transform:scaleX(0);transform-origin:0 50%;transition:transform 1.1s var(--ease) .5s}
+.head.in h2.lp .grad::after,html:not(.js) h2.lp .grad::after{transform:scaleX(1)}
+@keyframes lpshine{0%,15%{background-position:100% 0}60%,100%{background-position:0 0}}
+@media(max-width:600px){h2.lp{font-size:21px!important}}
+@media(prefers-reduced-motion:reduce){h2.lp .grad .w>span{animation:none!important}h2.lp .grad::after{transform:scaleX(1);transition:none}}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -966,7 +975,7 @@ footer .wrap{display:block}
 
 <section class="band slide" id="courses" data-name="Learning Options">
   <div class="wrap">
-    <div class="head rv"><span class="badge"><i></i>Our Learning Options</span><h2>Choose the <span class="grad">Right Learning Path</span> for Your Child</h2></div>
+    <div class="head rv"><span class="badge"><i></i>Our Learning Options</span><h2 class="lp">Choose the <span class="grad">Right Learning Path</span> for Your Child</h2></div>
     <div class="opts swipe" id="opts"></div>
   </div>
 </section>
