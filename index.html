@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zawiyah Online Islamic School</title>
-<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways on wide screens and, on phones, show one review at a time that fades to the next with arrow buttons, dots or a swipe (each with a teal quote mark, gold stars, a round initial badge and the course), under a 5.0 rating badge, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom; the phone layout is airy, with wider margins, more space between sections, no small section labels above headings and lighter card borders; text is compact, the team sits side by side, and the three learning options become tidy rows with a small photo, the name and Explore. Under the map, the three highlights sit in rounded chips with small icons. A "Get the Zawiyah App" card at the end of the page, just above the footer has the app icon, a Download for Android button for the APK file, an Open Web App button, and two short install tips for Android and iPhone; the menu and footer link to it too. A thin dashed line runs down the right edge of the page and fills downward in flowing teal as you scroll, led by a pulsing glowing head; a dot beside each section pops and rings as you reach it, and on wider screens a small pill with the section name appears briefly next to the head. On phones, cards rise into place with a soft blur and the contact tiles slide in from both sides. The footer is a single calm row with the logo, an Instagram icon (@zawiyahonline), the copyright and an Admin Access link. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, the hero's soft deep-teal glow carried behind the whole page as slowly drifting shading and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
+<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom; the phone layout is airy, with wider margins, more space between sections, no small section labels above headings and lighter card borders; text is compact, the team sits side by side, and the three learning options become tidy rows with a small photo, the name and Explore. Under the map, the three highlights sit in rounded chips with small icons. A "Get the Zawiyah App" card at the end of the page, just above the footer has the app icon, a Download for Android button for the APK file, an Open Web App button, and two short install tips for Android and iPhone; the menu and footer link to it too. A thin dashed line runs down the right edge of the page and fills downward in flowing teal as you scroll, led by a pulsing glowing head; a dot beside each section pops and rings as you reach it, and on wider screens a small pill with the section name appears briefly next to the head. On phones, cards rise into place with a soft blur and the contact tiles slide in from both sides. The footer is a single calm row with the logo, an Instagram icon (@zawiyahonline), the copyright and an Admin Access link. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, the hero's soft deep-teal glow carried behind the whole page as slowly drifting shading and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
 <meta name="description" content="Zawiyah Online Islamic School provides interactive Quran, Arabic and Islamic studies for children worldwide. Group, one-to-one and flexible classes with a free demo class.">
 <meta property="og:title" content="Zawiyah Online Islamic School">
 <meta property="og:description" content="Nurturing young minds globally with Islamic learning. Book a free demo class.">
@@ -1067,8 +1067,8 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
 @media(prefers-reduced-motion:reduce){.sp-p,.sp-p::after,.sp-p::before{animation:none}}
 /* phone: stronger, springier reveals */
 @media(max-width:820px){
-  .js .rv:not(.opt){transform:translateY(36px) scale(.96);filter:blur(5px);transition:opacity .9s var(--ease),transform .9s cubic-bezier(.2,1.2,.4,1),filter .9s var(--ease);transition-delay:calc(var(--d,0)*110ms)}
-  .js .rv.in:not(.opt){transform:none;filter:none}
+  .js .rv:not(.opt):not(.head){transform:translate3d(0,26px,0);filter:none!important;transition:opacity .7s cubic-bezier(.22,.8,.3,1),transform .7s cubic-bezier(.22,.8,.3,1);transition-delay:calc(var(--d,0)*90ms)}
+  .js .rv.in:not(.opt):not(.head){transform:none}
   .js .dept.rv:nth-child(odd){transform:translateX(-30px) scale(.94)}
   .js .dept.rv:nth-child(even){transform:translateX(30px) scale(.94)}
   .js .dept.rv.in{transform:none}
@@ -1159,6 +1159,13 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
 @media(prefers-reduced-motion:reduce){.bgfx i{animation:none}}
 #app.slide{padding-bottom:clamp(48px,6vw,88px)!important}
 @media(max-width:820px){#app.slide{padding-bottom:56px!important}}
+/* phone: smooth, light motion */
+@media(max-width:820px){
+  .bgfx i{animation:none!important;will-change:auto}
+  #opts .oimg img{transition:none!important;transform:none!important}
+  .js #opts .opt.rv{transition:opacity .6s cubic-bezier(.22,.8,.3,1),transform .6s cubic-bezier(.22,.8,.3,1)!important;transition-delay:calc(var(--d,0)*90ms)!important}
+  .sp-p{animation-duration:2.4s}
+}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -1252,7 +1259,8 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
   </div>
 </section>
 
-<section class="band slide revband" id="reviews" data-name="Reviews">
+<!-- Reviews are switched off for now: remove the word hidden below to show them again -->
+<section class="band slide revband" id="reviews" data-name="Reviews" hidden>
   <div class="wrap">
     <div class="head c rv"><h2>Parents &amp; Students <span class="grad">Reviews</span></h2><p class="sub">Real experiences from our learning community</p><span class="rating"><b class="rnum">5.0</b><span class="stars">★★★★★</span><span class="rlbl">5.0 Star Community Rating</span></span></div>
     <div class="rmq rv" id="rmq"><div class="rmq-track" id="revs"></div></div>
@@ -1400,7 +1408,8 @@ const reviews = [
 $('yr').textContent = new Date().getFullYear();
 
 /* reveal */
-const revealer = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); else if (e.boundingClientRect.top > innerHeight || e.boundingClientRect.bottom < 0) e.target.classList.remove('in'); }), {rootMargin:'0px 0px -6% 0px'});
+const phoneUI = matchMedia('(max-width:820px)').matches;
+const revealer = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); if (phoneUI) revealer.unobserve(e.target); } else if (!phoneUI && (e.boundingClientRect.top > innerHeight || e.boundingClientRect.bottom < 0)) e.target.classList.remove('in'); }), {rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el => revealer.observe(el));
 
 /* header + menu */
@@ -1551,7 +1560,7 @@ if (!still && hero) {
 }
 
 /* full-screen slides: numbers, dots, one slide per wheel / arrow key */
-const slides = [...document.querySelectorAll('.slide')], dots = $('dots');
+const slides = [...document.querySelectorAll('.slide:not([hidden])')], dots = $('dots');
 const pad = n => String(n).padStart(2, '0');
 slides.forEach((s, i) => { const n = document.createElement('span'); n.className = 'num'; n.setAttribute('aria-hidden', 'true'); n.textContent = pad(i + 1); s.prepend(n); });
 dots.innerHTML = slides.map((s, i) => `<button data-go="${i}" aria-label="${s.dataset.name}"><span>${s.dataset.name}</span><i></i></button>`).join('') + `<div class="count"><b>01</b> / ${pad(slides.length)}</div>`;
@@ -1672,10 +1681,10 @@ go();addEventListener('load',go);})();
 <script>
 /* scroll spine */
 (()=>{const sp=document.getElementById('spine'),pr=document.getElementById('spP'),main=sp&&sp.parentElement;if(!sp)return;
-const secs=[...main.querySelectorAll(':scope>section')].filter(x=>!x.classList.contains('hero'));let dots=[],top0=0,h=0,raf=0;
-const lay=()=>{const mt=main.getBoundingClientRect().top+scrollY;top0=secs[0].getBoundingClientRect().top+scrollY-mt;const end=main.getBoundingClientRect().bottom+scrollY-mt;h=end-top0;sp.style.top=top0+'px';sp.style.height=h+'px';
+const secs=[...main.querySelectorAll(':scope>section')].filter(x=>!x.classList.contains('hero')&&!x.hidden);let dots=[],top0=0,h=0,raf=0;
+const lay=()=>{const mt=main.getBoundingClientRect().top+scrollY;mtop=mt;top0=secs[0].getBoundingClientRect().top+scrollY-mt;const end=main.getBoundingClientRect().bottom+scrollY-mt;h=end-top0;sp.style.top=top0+'px';sp.style.height=h+'px';
 dots.forEach(d=>d.remove());dots=secs.map(x=>{const t=x.querySelector('h2,.head,.joy,img')||x;const d=document.createElement('i');d.className='sp-d';d._y=t.getBoundingClientRect().top+scrollY-mt-top0+12;d._n=x.dataset.name||'';d.style.top=d._y+'px';sp.appendChild(d);return d});upd()};
-const upd=()=>{raf=0;const y=scrollY+innerHeight*.6-(main.getBoundingClientRect().top+scrollY)-top0;const v=Math.max(0,Math.min(h,y));pr.style.height=v+'px';let cur='';dots.forEach(d=>{const on=v>=d._y;d.classList.toggle('on',on);if(on)cur=d._n});const tg=document.getElementById('spT');if(tg&&cur!==tg._c){tg._c=cur;tg.textContent=cur;tg.classList.toggle('show',!!cur);clearTimeout(tg._t);tg._t=setTimeout(()=>tg.classList.remove('show'),1800)}};
+let mtop=0;const upd=()=>{raf=0;const y=scrollY+innerHeight*.6-mtop-top0;const v=Math.max(0,Math.min(h,y));pr.style.height=v+'px';let cur='';dots.forEach(d=>{const on=v>=d._y;d.classList.toggle('on',on);if(on)cur=d._n});const tg=document.getElementById('spT');if(tg&&cur!==tg._c){tg._c=cur;tg.textContent=cur;tg.classList.toggle('show',!!cur);clearTimeout(tg._t);tg._t=setTimeout(()=>tg.classList.remove('show'),1800)}};
 addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});addEventListener('resize',lay);addEventListener('load',lay);lay();setTimeout(lay,1500)})();
 </script>
 </body>
