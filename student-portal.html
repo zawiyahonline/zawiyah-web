@@ -2,6 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <meta name="claude:search" content="Student portal for Zawiyah Online Islamic School where students and parents sign in to see their classes. Dark black and teal design matching the main Zawiyah site.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Student Portal | Zawiyah Online Islamic School</title>
   <meta name="description" content="Access your Zawiyah Online Islamic School student dashboard, live classes, course materials, assignments, and mentor feedback." />
@@ -15,55 +16,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            tealbg: {
-              DEFAULT: '#147382',
-              400: '#1A8798',
-              500: '#147382',
-              600: '#10616E',
-              700: '#0E5460',
-              800: '#0B434C',
-              900: '#083239',
-              950: '#052227',
-            },
-            tealtext: {
-              50: '#FFFFFF',
-              100: '#F0F8FA',
-              200: '#DCEDF2',
-              300: '#C2E0E7',
-              400: '#9DCBD5',
-              500: '#75B0BC',
-            },
-            accent: {
-              lavender: '#c188d5',
-              lime: '#baed2c',
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            display: ['"Outfit"', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="assets/lucide.min.js"></script>
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/portal-tw.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
   <style>
     /* Portal specific subtle styles */
     .tab-btn.active {
       background-color: rgba(255, 255, 255, 0.95);
-      color: #083239;
-      box-shadow: 0 4px 14px 0 rgba(5, 34, 39, 0.18);
+      color: #0a1012;
+      box-shadow: 0 4px 14px 0 rgba(5, 8, 9, 0.18);
     }
     .tab-btn:not(.active) {
       color: #DCEDF2;
@@ -78,12 +43,13 @@
     }
     .dash-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 16px 30px -10px rgba(5, 34, 39, 0.3);
+      box-shadow: 0 16px 30px -10px rgba(5, 8, 9, 0.3);
     }
     .progress-bar-fill {
       transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
     }
   </style>
+  <link rel="stylesheet" href="assets/portal-dark.css" />
 </head>
 <body class="bg-tealbg text-white font-sans antialiased selection:bg-white selection:text-tealbg min-h-screen flex flex-col justify-between overflow-x-hidden">
 
@@ -98,7 +64,7 @@
   <header class="relative z-50 w-full pt-5 pb-4 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 border-b border-white/10">
     <!-- Brand Logo -->
     <a href="index.html" class="group flex items-center gap-2.5 text-white font-display font-semibold text-xl tracking-tight py-1">
-      <img src="logo.png?v=6" alt="Zawiyah Online Islamic School" class="w-[130px] sm:w-[140px] md:w-[155px] h-auto object-contain select-none" />
+      <img src="img/logo.png" alt="Zawiyah Online Islamic School" class="w-[130px] sm:w-[140px] md:w-[155px] h-auto object-contain select-none" />
       <span class="text-[11px] font-sans font-medium px-2 py-0.5 rounded-full bg-accent-lime/20 text-accent-lime border border-accent-lime/30 uppercase tracking-wider ml-1">Portal</span>
     </a>
 
@@ -1820,8 +1786,8 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="auth.js"></script>
-  <script src="portal.js"></script>
-  <script src="script.js"></script>
+  <script src="assets/auth.js"></script>
+  <script src="assets/portal.js"></script>
+  <script src="assets/script.js"></script>
 </body>
 </html>

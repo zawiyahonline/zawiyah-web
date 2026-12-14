@@ -1,0 +1,4 @@
+/* portal pages: match the main site's black theme */
+html,body,body.bg-tealbg,body[class*="bg-tealbg"]{background-color:#050809!important}
+body{background-image:radial-gradient(1100px 560px at 80% -10%,rgba(20,115,130,.16),transparent 60%)!important;background-attachment:fixed}
+::selection{background:#2cc9b5;color:#04110f}

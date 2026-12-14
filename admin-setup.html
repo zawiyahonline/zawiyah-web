@@ -2,6 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <meta name="claude:search" content="Admin setup page for Zawiyah Online Islamic School. Dark black and teal design matching the main Zawiyah site.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Resend Configuration | Zawiyah Online Islamic School</title>
   <meta name="description" content="Secure administrative Resend configuration and real Gmail OTP delivery setup." />
@@ -15,47 +16,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            tealbg: {
-              DEFAULT: '#147382',
-              400: '#1A8798',
-              500: '#147382',
-              600: '#10616E',
-              700: '#0E5460',
-              800: '#0B434C',
-              900: '#083239',
-              950: '#052227',
-            },
-            tealtext: {
-              50: '#FFFFFF',
-              100: '#F0F8FA',
-              200: '#DCEDF2',
-              300: '#C2E0E7',
-              400: '#9DCBD5',
-              500: '#75B0BC',
-            },
-            accent: {
-              lavender: '#c188d5',
-              lime: '#baed2c',
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            display: ['"Outfit"', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="styles.css" />
+  <script src="assets/lucide.min.js"></script>
+  <link rel="stylesheet" href="assets/portal-tw.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/portal-dark.css" />
 </head>
 <body class="bg-tealbg text-white font-sans antialiased min-h-screen flex flex-col justify-between overflow-x-hidden">
 
@@ -198,7 +164,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="script.js"></script>
+  <script src="assets/script.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       if (window.lucide) window.lucide.createIcons();

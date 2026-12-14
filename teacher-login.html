@@ -2,6 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <meta name="claude:search" content="Teacher sign-in page for Zawiyah Online Islamic School faculty. Dark black and teal design matching the main Zawiyah site.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Teacher Portal | Zawiyah Online Islamic School</title>
   <meta name="description" content="Dedicated educator workspace for Zawiyah Online Islamic School faculty members to oversee classes, track student progress, and manage live learning schedules." />
@@ -15,53 +16,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            tealbg: {
-              DEFAULT: '#147382',
-              400: '#1A8798',
-              500: '#147382',
-              600: '#10616E',
-              700: '#0E5460',
-              800: '#0B434C',
-              900: '#083239',
-              950: '#052227',
-            },
-            tealtext: {
-              50: '#FFFFFF',
-              100: '#F0F8FA',
-              200: '#DCEDF2',
-              300: '#C2E0E7',
-              400: '#9DCBD5',
-              500: '#75B0BC',
-            },
-            accent: {
-              lavender: '#c188d5',
-              lime: '#baed2c',
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            display: ['"Outfit"', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="assets/lucide.min.js"></script>
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/portal-tw.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
   <style>
     .teacher-nav-btn.active {
       background-color: #baed2c;
-      color: #083239;
+      color: #0a1012;
       font-weight: 700;
     }
     .teacher-nav-btn {
@@ -77,9 +42,10 @@
     }
     .t-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 16px 28px -8px rgba(5, 34, 39, 0.25);
+      box-shadow: 0 16px 28px -8px rgba(5, 8, 9, 0.25);
     }
   </style>
+  <link rel="stylesheet" href="assets/portal-dark.css" />
 </head>
 <body class="bg-tealbg text-white font-sans antialiased selection:bg-white selection:text-tealbg min-h-screen flex flex-col justify-between overflow-x-hidden">
 
@@ -94,7 +60,7 @@
   <header class="relative z-50 w-full pt-5 pb-4 px-4 sm:px-8 md:px-12 max-w-7xl mx-auto flex items-center justify-between transition-all duration-300 border-b border-white/10">
     <!-- Brand Logo -->
     <a href="index.html" class="group flex items-center gap-2.5 text-white font-display font-semibold text-xl tracking-tight py-1">
-      <img src="logo.png?v=6" alt="Zawiyah Online Islamic School" class="w-[130px] sm:w-[140px] md:w-[155px] h-auto object-contain select-none" />
+      <img src="img/logo.png" alt="Zawiyah Online Islamic School" class="w-[130px] sm:w-[140px] md:w-[155px] h-auto object-contain select-none" />
       <span class="text-[11px] font-sans font-medium px-2 py-0.5 rounded-full bg-white/20 text-white border border-white/30 uppercase tracking-wider ml-1">Faculty</span>
     </a>
 
@@ -709,7 +675,7 @@
   <footer class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 py-6 border-t border-white/15 text-xs text-tealtext-300 flex flex-col sm:flex-row items-center justify-between gap-4">
     <div class="flex items-center gap-3">
       <a href="index.html" class="font-display font-semibold text-white text-sm tracking-tight flex items-center gap-2">
-        <img src="logo.png" alt="Zawiyah Logo" class="h-6 w-auto object-contain" />
+        <img src="img/logo.png" alt="Zawiyah Logo" class="h-6 w-auto object-contain" />
         <span>Zawiyah</span>
       </a>
       <span class="text-white/30">•</span>
@@ -722,8 +688,8 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="auth.js"></script>
-  <script src="teacher.js"></script>
-  <script src="script.js"></script>
+  <script src="assets/auth.js"></script>
+  <script src="assets/teacher.js"></script>
+  <script src="assets/script.js"></script>
 </body>
 </html>
