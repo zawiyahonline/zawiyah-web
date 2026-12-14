@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zawiyah Online Islamic School</title>
-<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia), read parent and student reviews in compact cards that glide sideways, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class, and on phones it sits at the bottom with compact, standard text sizes. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration.">
+<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia), read parent and student reviews in compact cards that glide sideways, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options and contact departments become swipeable card rows with position dots. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration.">
 <meta name="description" content="Zawiyah Online Islamic School provides interactive Quran, Arabic and Islamic studies for children worldwide. Group, one-to-one and flexible classes with a free demo class.">
 <meta property="og:title" content="Zawiyah Online Islamic School">
 <meta property="og:description" content="Nurturing young minds globally with Islamic learning. Book a free demo class.">
@@ -785,6 +785,30 @@ footer .wrap{display:block}
   .chat{right:10px;bottom:calc(max(10px,env(safe-area-inset-bottom,0px)) + 66px)}
 }
 @media(max-width:360px){.dk{font-size:12px}.dk .ico{display:none}}
+/* phone: swipe rows, compact team, livelier cards */
+@media(max-width:600px){
+  .slide,.band{padding:44px 18px!important}
+  .hero.slide{padding-top:78px!important;padding-bottom:36px!important}
+  h2{font-size:24px!important}
+  .fam{width:min(56%,210px)}
+  .welcome{letter-spacing:.16em}
+  .team{flex-direction:row!important;gap:10px}
+  .person{flex:1;flex-direction:column!important;text-align:center!important;align-items:center;gap:8px!important;padding:16px 10px!important}
+  .person .pi{display:flex;flex-direction:column;align-items:center}
+  .person a{margin-top:6px}
+  .swipe{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px!important;padding:4px 18px 6px!important;max-width:none!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-top:0!important}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 80%;scroll-snap-align:center}
+  .opt{border-color:rgba(44,201,181,.16)!important}
+  .oimg{aspect-ratio:16/10}
+  .depts.swipe>.dept{flex-basis:78%;padding:18px!important;border:1px solid rgba(44,201,181,.16)!important;border-radius:16px!important;background:linear-gradient(180deg,var(--card2),var(--card))!important}
+  .sdots{display:flex;justify-content:center;gap:6px;margin-top:14px}
+  .sdots i{width:6px;height:6px;border-radius:99px;background:rgba(255,255,255,.18);transition:width .3s var(--ease),background .3s}
+  .sdots i.on{width:20px;background:var(--acc)}
+  .head .badge{box-shadow:0 0 0 1px rgba(44,201,181,.15),0 8px 24px -12px rgba(44,201,181,.5)}
+  .joyband{padding-block:28px!important}
+}
+@media(min-width:601px){.sdots{display:none}}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -880,7 +904,7 @@ footer .wrap{display:block}
 <section class="band slide" id="courses" data-name="Learning Options">
   <div class="wrap">
     <div class="head rv"><span class="badge"><i></i>Our Learning Options</span><h2>Choose the <span class="grad">Right Learning Path</span> for Your Child</h2></div>
-    <div class="opts" id="opts"></div>
+    <div class="opts swipe" id="opts"></div>
   </div>
 </section>
 
@@ -912,7 +936,7 @@ footer .wrap{display:block}
   <div class="wrap">
     <div class="cgrid">
       <div class="head rv"><span class="badge"><i></i>Dedicated Support &amp; Communications</span><h2>Let's Connect With <span class="grad">Zawiyah</span></h2><p class="sub">Have a question, need help, want to join our team, or have a concern? Choose the right department below.</p></div>
-      <div class="depts" id="depts"></div>
+      <div class="depts swipe" id="depts"></div>
     </div>
   </div>
 </section>
@@ -1279,6 +1303,17 @@ cb.addEventListener('click', e => {
 });
 
 }
+</script>
+<script>
+/* swipe-row position dots (phone only) */
+document.querySelectorAll('.swipe').forEach(row=>{
+  const n=row.children.length; if(n<2) return;
+  const d=document.createElement('div'); d.className='sdots'; d.setAttribute('aria-hidden','true');
+  d.innerHTML='<i></i>'.repeat(n); row.after(d);
+  const dots=[...d.children];
+  const upd=()=>{const w=row.firstElementChild.getBoundingClientRect().width+12;const k=Math.min(n-1,Math.round(row.scrollLeft/w));dots.forEach((x,i)=>x.classList.toggle('on',i===k));};
+  row.addEventListener('scroll',upd,{passive:true}); upd();
+});
 </script>
 </body>
 </html>
