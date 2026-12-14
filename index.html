@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zawiyah Online Islamic School</title>
-<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways on wide screens and, on phones, sit still in a swipeable row with position dots (each with a teal quote mark, gold stars, a round initial badge and the course), under a 5.0 rating badge, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options become a swipeable card row with position dots. Under the map, the three highlights sit in rounded chips with small icons. The contact section shows four department tiles, each with an icon, name, contact person and a green WhatsApp pill (two by two on phones, with the longer description shown only on wider screens). A "Get the Zawiyah App" card before the contact section has the app icon, a Download for Android button for the APK file, an Open Web App button, and two short install tips for Android and iPhone; the menu and footer link to it too. A thin teal line runs down the left edge of the page and fills downward as you scroll, with a small dot beside each section that lights up as you reach it. The contact section is short: a heading, one line and the department tiles. The footer is a single calm row with the logo, an Instagram icon (@zawiyahonline), the copyright and an Admin Access link. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
+<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways on wide screens and, on phones, sit still in a swipeable row with position dots (each with a teal quote mark, gold stars, a round initial badge and the course), under a 5.0 rating badge, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options become a swipeable card row with position dots. Under the map, the three highlights sit in rounded chips with small icons. The contact section shows four department tiles, each with an icon, name, contact person and a green WhatsApp pill (two by two on phones, with the longer description shown only on wider screens). A "Get the Zawiyah App" card before the contact section has the app icon, a Download for Android button for the APK file, an Open Web App button, and two short install tips for Android and iPhone; the menu and footer link to it too. A thin dashed line runs down the right edge of the page and fills downward in flowing teal as you scroll, led by a pulsing glowing head; a dot beside each section pops and rings as you reach it, and a small pill with the section name appears briefly next to the head. On phones, cards rise into place with a soft blur and the contact tiles slide in from both sides. The contact section is short: a heading, one line and the department tiles. The footer is a single calm row with the logo, an Instagram icon (@zawiyahonline), the copyright and an Admin Access link. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
 <meta name="description" content="Zawiyah Online Islamic School provides interactive Quran, Arabic and Islamic studies for children worldwide. Group, one-to-one and flexible classes with a free demo class.">
 <meta property="og:title" content="Zawiyah Online Islamic School">
 <meta property="og:description" content="Nurturing young minds globally with Islamic learning. Book a free demo class.">
@@ -1048,6 +1048,31 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
   .fbot{justify-content:center;flex-direction:column;gap:6px;text-align:center}
   #contact .head .sub{font-size:14px!important}
 }
+/* spine v2: right side, livelier */
+.spine{left:auto!important;right:calc(max(5vw,20px) / 2 - 1px)}
+.dots{display:none!important}
+.sp-l{background:repeating-linear-gradient(180deg,rgba(255,255,255,.10) 0 6px,transparent 6px 14px)!important}
+.sp-p{background:linear-gradient(180deg,transparent 0,rgba(210,255,249,.95) 50%,transparent 100%) 0 0/100% 180px repeat-y,linear-gradient(180deg,rgba(44,201,181,.15),#2cc9b5 140px,#2cc9b5) 0 0/100% 100% no-repeat!important;animation:spflow 1.8s linear infinite}
+@keyframes spflow{to{background-position:0 180px,0 0}}
+.sp-p::after{width:10px!important;height:10px!important;margin-left:-5px!important;bottom:-5px!important;background:#bff7ef!important;animation:sphead 1.4s ease-in-out infinite}
+.sp-p::before{content:"";position:absolute;left:50%;bottom:-13px;width:26px;height:26px;margin-left:-13px;border-radius:50%;border:1.5px solid rgba(44,201,181,.6);animation:spring 1.8s ease-out infinite}
+@keyframes sphead{50%{box-shadow:0 0 18px 6px rgba(44,201,181,.9)}}
+@keyframes spring{from{transform:scale(.3);opacity:1}to{transform:scale(1.3);opacity:0}}
+.sp-d{transform:scale(.8);transition:transform .5s cubic-bezier(.3,1.6,.5,1),border-color .4s,box-shadow .4s,background .4s}
+.sp-d.on{transform:scale(1.15)}
+.sp-d.on::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #2cc9b5;animation:spring 1.2s ease-out 1 both}
+.sp-tag{position:absolute;right:14px;bottom:-12px;white-space:nowrap;font:600 11px var(--display);letter-spacing:.06em;text-transform:uppercase;color:#d9f7f3;background:rgba(6,22,22,.88);border:1px solid rgba(44,201,181,.45);padding:5px 10px;border-radius:999px;box-shadow:0 6px 20px -8px rgba(44,201,181,.6);opacity:0;transform:translateX(8px) scale(.9);transition:opacity .35s,transform .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
+.sp-tag.show{opacity:1;transform:none}
+@media(max-width:820px){.spine{right:7px!important;left:auto!important}.sp-tag{font-size:10px;padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){.sp-p,.sp-p::after,.sp-p::before{animation:none}}
+/* phone: stronger, springier reveals */
+@media(max-width:820px){
+  .js .rv:not(.opt){transform:translateY(36px) scale(.96);filter:blur(5px);transition:opacity .9s var(--ease),transform .9s cubic-bezier(.2,1.2,.4,1),filter .9s var(--ease);transition-delay:calc(var(--d,0)*110ms)}
+  .js .rv.in:not(.opt){transform:none;filter:none}
+  .js .dept.rv:nth-child(odd){transform:translateX(-30px) scale(.94)}
+  .js .dept.rv:nth-child(even){transform:translateX(30px) scale(.94)}
+  .js .dept.rv.in{transform:none}
+}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -1096,7 +1121,7 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
 </header>
 
 <main>
-<div class="spine" id="spine" aria-hidden="true"><i class="sp-l"></i><i class="sp-p" id="spP"></i></div>
+<div class="spine" id="spine" aria-hidden="true"><i class="sp-l"></i><i class="sp-p" id="spP"><b class="sp-tag" id="spT"></b></i></div>
 
 <section class="band hero slide" id="home" data-name="Home">
   <div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -1578,8 +1603,8 @@ go();addEventListener('load',go);})();
 (()=>{const sp=document.getElementById('spine'),pr=document.getElementById('spP'),main=sp&&sp.parentElement;if(!sp)return;
 const secs=[...main.querySelectorAll(':scope>section')].filter(x=>!x.classList.contains('hero'));let dots=[],top0=0,h=0,raf=0;
 const lay=()=>{const mt=main.getBoundingClientRect().top+scrollY;top0=secs[0].getBoundingClientRect().top+scrollY-mt;const end=main.getBoundingClientRect().bottom+scrollY-mt;h=end-top0;sp.style.top=top0+'px';sp.style.height=h+'px';
-dots.forEach(d=>d.remove());dots=secs.map(x=>{const t=x.querySelector('h2,.head,.joy,img')||x;const d=document.createElement('i');d.className='sp-d';d._y=t.getBoundingClientRect().top+scrollY-mt-top0+12;d.style.top=d._y+'px';sp.appendChild(d);return d});upd()};
-const upd=()=>{raf=0;const y=scrollY+innerHeight*.6-(main.getBoundingClientRect().top+scrollY)-top0;const v=Math.max(0,Math.min(h,y));pr.style.height=v+'px';dots.forEach(d=>d.classList.toggle('on',v>=d._y))};
+dots.forEach(d=>d.remove());dots=secs.map(x=>{const t=x.querySelector('h2,.head,.joy,img')||x;const d=document.createElement('i');d.className='sp-d';d._y=t.getBoundingClientRect().top+scrollY-mt-top0+12;d._n=x.dataset.name||'';d.style.top=d._y+'px';sp.appendChild(d);return d});upd()};
+const upd=()=>{raf=0;const y=scrollY+innerHeight*.6-(main.getBoundingClientRect().top+scrollY)-top0;const v=Math.max(0,Math.min(h,y));pr.style.height=v+'px';let cur='';dots.forEach(d=>{const on=v>=d._y;d.classList.toggle('on',on);if(on)cur=d._n});const tg=document.getElementById('spT');if(tg&&cur!==tg._c){tg._c=cur;tg.textContent=cur;tg.classList.toggle('show',!!cur);clearTimeout(tg._t);tg._t=setTimeout(()=>tg.classList.remove('show'),1800)}};
 addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});addEventListener('resize',lay);addEventListener('load',lay);lay();setTimeout(lay,1500)})();
 </script>
 </body>
