@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zawiyah Online Islamic School</title>
-<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways (each with a teal quote mark, gold stars, a round initial badge and the course), under a 5.0 rating badge, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options become a swipeable card row with position dots. Under the map, the three highlights sit in rounded chips with small icons. The contact section shows four department tiles, each with an icon, name, contact person and a green WhatsApp pill (two by two on phones, with the longer description shown only on wider screens). The footer has the logo, links as small rounded chips and the copyright. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
+<meta name="claude:search" content="Website for an online Islamic school for children with group, one-to-one and flexible classes. Visitors land on a calm first screen with just the family illustration, then read the school's story, meet the team, explore learning options (each opens its own detail page with a photo, schedules and enrol buttons), see a dotted world map of where students learn (Kerala, Bengaluru, the Gulf, UK, USA, Canada, Singapore and Australia) with country names on the map, which on phones pans sideways and opens on India and the Gulf, read parent and student reviews in compact cards that glide sideways on wide screens and, on phones, sit still in a swipeable row with position dots (each with a teal quote mark, gold stars, a round initial badge and the course), under a 5.0 rating badge, and book a free demo class or send an enquiry through WhatsApp. A bar that stays on screen offers Free Demo Class and Teacher Selection Demo Class. On phones it sits at the bottom, text is compact, the team sits side by side, and learning options become a swipeable card row with position dots. Under the map, the three highlights sit in rounded chips with small icons. The contact section shows four department tiles, each with an icon, name, contact person and a green WhatsApp pill (two by two on phones, with the longer description shown only on wider screens). The footer has the logo, links as small rounded chips and the copyright. A cinematic, full-screen section layout with dot navigation and large faint section numbers, with free fast scrolling: soft drifting colour blobs and a mouse-following light in the hero, headings that rise word by word, story text that lights up as you scroll, the children illustration zooms in, a map that unfolds, cards that tilt toward the cursor and magnetic buttons. Professional black theme with a faint grid background, soft deep-teal glow and a single teal accent colour for highlighted heading words, buttons and hover borders, with a floating cartoon family illustration. The first screen shows only the family illustration, centred, with the Zawiyah logo at the top left of the header.">
 <meta name="description" content="Zawiyah Online Islamic School provides interactive Quran, Arabic and Islamic studies for children worldwide. Group, one-to-one and flexible classes with a free demo class.">
 <meta property="og:title" content="Zawiyah Online Islamic School">
 <meta property="og:description" content="Nurturing young minds globally with Islamic learning. Book a free demo class.">
@@ -967,6 +967,14 @@ footer{padding-top:40px!important}
   .ftop nav a,.ftop nav button{font-size:12px!important;padding:6px 11px}
   .fbot{text-align:center}
 }
+/* phone: reviews as a still, swipeable row */
+@media(max-width:820px){
+  .rmq{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-mask-image:none;mask-image:none;margin:0 -18px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .rmq::-webkit-scrollbar{display:none}
+  .rmq-track{animation:none!important;transform:none!important;gap:12px!important;padding:6px 18px 10px!important}
+  .rmq-track>.rcard[aria-hidden="true"]{display:none!important}
+  .rmq-track>.rcard{scroll-snap-align:center;width:min(280px,78vw)!important}
+}
 @media(prefers-reduced-motion:reduce){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(prefers-reduced-motion:reduce){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
@@ -1457,6 +1465,11 @@ cb.addEventListener('click', e => {
 </script>
 <script>
 /* swipe-row position dots (phone only) */
+(()=>{const r=document.getElementById('rmq');if(!r||!matchMedia('(max-width:820px)').matches)return;
+const cards=[...r.querySelectorAll('.rcard:not([aria-hidden])')];if(cards.length<2)return;
+const d=document.createElement('div');d.className='sdots';d.setAttribute('aria-hidden','true');d.innerHTML='<i></i>'.repeat(cards.length);r.after(d);
+const dots=[...d.children];const upd=()=>{const w=cards[0].getBoundingClientRect().width+12;const k=Math.min(cards.length-1,Math.round(r.scrollLeft/w));dots.forEach((x,i)=>x.classList.toggle('on',i===k));};
+r.addEventListener('scroll',upd,{passive:true});upd();})();
 document.querySelectorAll('.swipe').forEach(row=>{
   const n=row.children.length; if(n<2) return;
   const d=document.createElement('div'); d.className='sdots'; d.setAttribute('aria-hidden','true');
