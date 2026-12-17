@@ -1398,10 +1398,13 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
 .story .glass .mission{font-size:14.5px!important;line-height:1.55!important;padding:14px 14px 14px 42px!important}
 .story .glass .mission .q{left:12px;top:14px;width:20px;height:20px}
 }
+.lite .bgfx i{animation:none!important;will-change:auto!important}
+.lite *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.lite .joy img{filter:none!important}
 @media(max-width:0px){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(max-width:0px){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('js');var n=navigator,m=n.deviceMemory,c=n.hardwareConcurrency;if((m&&m<=4)||(c&&c<=4)||n.connection&&n.connection.saveData)d.classList.add('lite');window.addEventListener('error',function(){setTimeout(function(){var r=document.querySelectorAll('.rv');for(var i=0;i<r.length;i++)r[i].classList.add('in')},400)})})()</script>
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -1947,5 +1950,6 @@ if(matchMedia('(hover:hover)').matches){j.addEventListener('pointermove',e=>{con
 <script>document.querySelectorAll('.tm-mq').forEach(function(m){m.addEventListener('touchstart',function(){m.classList.add('hold')},{passive:true});m.addEventListener('touchend',function(){m.classList.remove('hold')})});</script>
 <script>(()=>{const j=document.querySelector('.joy');if(!j||matchMedia('(max-width:0px)').matches)return;const im=j.querySelector('img');let t=0;const u=()=>{t=0;const r=j.getBoundingClientRect(),h=innerHeight;let p=(h-r.top)/(h+r.height);p=Math.max(0,Math.min(1,p));const c=p-.5;im.style.setProperty('--js',(1-Math.abs(c)*.3).toFixed(3));im.style.setProperty('--jt',(c*-70).toFixed(1)+'px');0};addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(u)},{capture:true,passive:true});addEventListener('resize',u);u()})();</script>
 <script>document.querySelectorAll('a[href="download/zawiyah.apk"]').forEach(a=>a.addEventListener('click',()=>{const m=a.querySelector('small');if(!m)return;const o=m.dataset.o||(m.dataset.o=m.textContent);a.classList.add('dl');m.textContent='Downloading 59 MB… check your notifications';clearTimeout(a._t);a._t=setTimeout(()=>{m.textContent=o;a.classList.remove('dl')},9000)}));</script>
+<script>(function(){var t=0;function chk(){t=0;var h=innerHeight,r=document.querySelectorAll('.rv:not(.in)');for(var i=0;i<r.length;i++){var b=r[i].getBoundingClientRect();if(b.top<h*.95&&b.bottom>0)r[i].classList.add('in')}}addEventListener('scroll',function(){if(!t)t=setTimeout(chk,250)},{passive:true,capture:true});addEventListener('load',function(){setTimeout(chk,1500)});setTimeout(chk,3000)})();</script>
 </body>
 </html>
