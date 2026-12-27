@@ -730,7 +730,7 @@ footer .wrap{display:block}
 .rcard figcaption b{display:block;color:var(--ink);font:600 14.5px var(--display)}
 #reviews .head{margin-bottom:clamp(24px,4vh,40px)}
 @media(max-width:0px){.rmq{overflow-x:auto}.rmq-track{animation:none}}
-/* quick-action dock: Free Demo Class + Teacher Selection */
+/* quick-action dock: demo sign-in, booking and teacher selection */
 .dock{position:fixed;left:max(18px,env(safe-area-inset-left,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:30;display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(10,16,18,.82);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 40px -18px rgba(0,0,0,.9)}
 .dk{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;font:600 14px 'Plus Jakarta Sans',sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s,translate .3s var(--ease)}
 .dk1{background:#14937f;color:#fff}.dk1:hover{background:#18a88f}
@@ -1437,6 +1437,8 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
 }
 @media(max-width:0px){.js .slide .joy{scale:1;opacity:1}.js .mapbox{clip-path:none}.js .story .glass p .sw{color:inherit}}
 @media(max-width:0px){:not(.intro-ov *):not(.intro-ov),:not(.intro-ov *):not(.intro-ov)::before,:not(.intro-ov *):not(.intro-ov)::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .rv.l,.js .rv.r,.js .rv.z,.js .rv.f,.js .head.rv>*,.js .mapbox .map>g[transform]{opacity:1;transform:none}.head .grad{background-size:100% .32em}}
+@media(max-width:700px){.dock .teacher-shortcut{display:none}}
+@media(max-width:360px){.dock .dk{font-size:11.5px;padding:0 3px}}
 </style>
 <script>(function(){var d=document.documentElement;if(!('IntersectionObserver' in window))return;d.classList.add('js');var n=navigator,m=n.deviceMemory,c=n.hardwareConcurrency;if((m&&m<=4)||(c&&c<=4)||n.connection&&n.connection.saveData)d.classList.add('lite');window.addEventListener('error',function(){setTimeout(function(){var r=document.querySelectorAll('.rv');for(var i=0;i<r.length;i++)r[i].classList.add('in')},400)})})()</script>
 </head>
@@ -1473,6 +1475,7 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
       <a href="#about">About</a>
       <a href="#courses">Courses</a>
       <a href="#app">Get the App</a>
+      <a class="sm" href="https://zawiyah-app-e0b5f.web.app/?demo=1">Join Demo Class</a>
       <a class="sm" href="student-portal.html">Student Portal</a>
       <a class="sm" href="teacher-login.html">Teacher Login</a>
       <a class="sm" href="teacher-selection-demo.html">Teacher Selection Demo</a>
@@ -1621,7 +1624,10 @@ footer{padding:28px max(5vw,20px) calc(96px + env(safe-area-inset-bottom,0px))!i
   </div>
 </footer>
 
-<div class="dock" role="group" aria-label="Quick actions"><button class="dk dk1" data-demo><i></i>Free Demo Class</button><a class="dk dk2" href="teacher-selection-demo.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="m16 11 2 2 4-4"/></svg>Teacher Selection</a></div>
+<div class="dock" role="group" aria-label="Quick actions">
+  <a class="dk dk1" href="https://zawiyah-app-e0b5f.web.app/?demo=1"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="13" height="14" rx="3"/><path d="M15 10l7-4v12l-7-4z"/></svg>Join Demo Class</a>
+  <button class="dk dk2" data-demo>Book Free Demo</button>
+  <a class="dk dk2 teacher-shortcut" href="teacher-selection-demo.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="m16 11 2 2 4-4"/></svg>Teacher Selection</a></div>
 <button class="chat-fab" id="chatBtn" aria-label="Open Zawiyah support chat" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg></button>
 <div class="chat" id="chat" role="dialog" aria-label="Zawiyah Support">
   <div class="ch"><span class="zw">ZW</span><div><b>Zawiyah Support</b><span>Online • Typically replies instantly</span></div></div>
